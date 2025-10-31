@@ -1,0 +1,324 @@
+/* Gaya Umum */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333; 
+    background-color: #f4f7fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header dan Navigasi */
+.main-header {
+    background-color: #343a40; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #f8f9fa;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.main-footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1.1em;
+    margin-top: auto;
+}
+
+/* ========================================= */
+/* BAGIAN 1: WELCOME (index.html) */
+/* ========================================= */
+.welcome-section {
+    /* Gradien Biru Sesuai Gambar */
+    background: linear-gradient(to right, #66e6f7, #040268); 
+    padding: 0;
+    margin: 0;
+    position: relative; 
+    overflow: hidden; 
+    min-height: 600px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    color: white; /* Atur warna teks menjadi putih untuk kontras */
+}
+
+.welcome-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+/* Foto Setengah Bulatan Styling */
+.photo-container {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 350px; 
+    height: 700px; 
+    overflow: hidden;
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.5);
+    /* Bentuk melengkung di sisi kanan wadah foto */
+    border-radius: 0 500px 500px 0; 
+}
+
+.half-circle-photo {
+    width: 700px; /* Diameter 2x lebar wadah */
+    height: 700px; 
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0; 
+    transform: translateX(-50%); /* Geser 50% ke kiri */
+    border: 5px solid white; 
+}
+
+.welcome-content {
+    max-width: 60%; 
+    padding: 40px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); 
+    text-align: left;
+    line-height: 1.7;
+    font-size: 1.1em;
+}
+
+.welcome-title {
+    font-family: 'Georgia', serif;
+    font-size: 3em;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    color: #c0b07f; /* Warna kuning/emas untuk judul */
+    letter-spacing: 2px;
+}
+
+.impact-quote {
+    font-weight: 700;
+    margin-top: 30px;
+    padding-top: 10px;
+    border-top: 2px solid #ffc107;
+}
+
+/* ========================================= */
+/* BAGIAN 2: ABOUT (about.html) */
+/* ========================================= */
+.about-section-container {
+    flex-grow: 1;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background-color: #66e6f7, #040268; /* Warna dasar biru tua */
+    background-image: linear-gradient(135deg, #66e6f7, #040268);
+    color: white;
+}
+
+/* Efek Latar Belakang Gelombang/Awan (menggunakan pseudo-element) */
+.about-section-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Gradien biru utama dan filter untuk efek gelombang */
+    background-image: linear-gradient(135deg, #66e6f7, #040268);
+    filter: brightness(1.2) hue-rotate(-20deg);
+    
+    /* SVG mask untuk bentuk gelombang */
+    mask-image: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23FFFFFF" fill-opacity="1" d="M0,64L48,80C96,96,192,128,288,144C384,160,480,160,576,176C672,192,768,224,864,213.3C960,203,1056,149,1152,144C1248,139,1344,181,1392,202.7L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+    mask-size: cover;
+    mask-repeat: no-repeat;
+    mask-position: bottom;
+}
+
+.about-content-box {
+    max-width: 900px;
+    padding: 40px;
+    z-index: 10;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.about-title {
+    font-size: 3em;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.about-text p {
+    line-height: 1.8;
+    font-size: 1.1em;
+    text-align: left;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* ========================================= */
+/* BAGIAN 3: SKILLS (skills.html) */
+/* ========================================= */
+.skills-section {
+    background: linear-gradient(500deg, #66e6f7, #040268);
+    padding: 50px 20px 80px;
+    margin: 0;
+    text-align: center;
+    flex-grow: 1;
+}s
+
+.skills-title {
+    color: white;
+    font-size: 3em;
+    border-bottom: 4px solid white;
+    padding-bottom: 10px;
+    display: inline-block;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+}
+
+.skills-grid {
+    display: grid;
+    /* Membuat layout 3-2 terpusat */
+    grid-template-columns: 1fr repeat(40, auto) 1fr; 
+    gap: 75px;
+    max-width: 700px;
+    margin: 0 auto;
+    justify-items: center; 
+}
+
+/* Aturan penempatan grid untuk 3 item di baris atas (Kolom 2, 3, 4) */
+.skills-grid > div:nth-child(1) { grid-column: 2; }
+.skills-grid > div:nth-child(2) { grid-column: 3; }
+.skills-grid > div:nth-child(3) { grid-column: 4; }
+
+/* Aturan penempatan grid untuk 2 item di baris bawah (Terpusat) */
+.skills-grid > div:nth-child(4) { 
+    grid-column: 2 / span 2; 
+    justify-self: end; 
+}
+.skills-grid > div:nth-child(5) { 
+    grid-column: 3 / span 2; 
+    justify-self: start; 
+}
+
+.skill-item {
+    text-align: center;
+    width: 120px;
+}
+
+.skill-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15%;
+    padding: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+    margin-bottom: 5px;
+}
+
+.skill-item p {
+    margin-top: 5px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 1px 1px 2px #333;
+}
+
+/* ========================================= */
+/* BAGIAN 4 & 5: WORKS & CONTACT (Umum) */
+/* ========================================= */
+.content-section {
+    background: linear-gradient(135deg, #66e6f7, #040268);
+    flex-grow: 1;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #004c99;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.section-title {
+    text-align: center;
+    color: #333;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    border-bottom: 4px solid #007bff;
+    padding-bottom: 10px;
+    display: block;
+    text-transform: uppercase;
+}
+
+/* WORKS Styling */
+.works-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.works-list li {
+    background-color: #e9f0f5;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 500;
+    border-left: 5px solid #040268; 
+    box-shadow: 0 2px 4px #66e6f7(0, 0, 0, 0.05);
+}
+
+/* CONTACT Styling */
+.contact-details {
+    line-height: 2.2;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.contact-details strong {
+    color: #217ada;
+}
+
+.contact-details a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
